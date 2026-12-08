@@ -5,6 +5,8 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('/', [PageController::class, 'index'])->name("index");
 
+Route::get('/today', [PageController::class, 'today'])->name("futuri");
+
 
 Route::get('/chisiamo',[PageController::class, 'about'])->name("chisiamo");
 

@@ -39,7 +39,12 @@
                 @endforeach
             </tbody>
         </table>
+        <div class="text-center my-3">
 
-
+            @if (!($isToday)) 
+                <a class="btn btn-secondary" href="{{route('futuri')}}">Vedi i treni di oggi o futuri</a>
+            @else <a class="btn btn-secondary" href="{{route('index')}}">Vedi tutti i treni</a>
+            @endif
+        </div>
     </div>
 @endsection
