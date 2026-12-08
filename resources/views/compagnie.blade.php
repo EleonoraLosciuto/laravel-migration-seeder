@@ -1,8 +1,6 @@
 @extends('layouts.master')
 
-@section("page-title")
-    I Partner
-@endsection
+@section("page-title", "I Partner")
 
 @section("content")
     <div class="container">
