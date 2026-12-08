@@ -16,5 +16,10 @@
         "sass": "^1.56.1",
         "tailwindcss": "^4.0.0",
         "vite": "^7.0.7"
+    },
+    "allowScripts": {
+        "bootstrap@5.3.9": true,
+        "@parcel/watcher@2.6.0": true,
+        "esbuild@0.28.2": true
     }
 }
