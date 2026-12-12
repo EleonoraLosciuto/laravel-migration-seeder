@@ -16,7 +16,7 @@ class TrainsTableSeeder extends Seeder
     public function run(Faker $faker): void
     {
 
-        for($i = 0; $i < 200; $i++) {
+        for($i = 0; $i < 100; $i++) {
         $newTrain = new Train();
             
             $rand_company = rand(1,3);
@@ -25,7 +25,7 @@ class TrainsTableSeeder extends Seeder
             else $_company="Trenord";
 
 
-            $departure_date_time = $faker->dateTimeThisYear('2026-12-31');
+            $departure_date_time = $faker->dateTimeBetween('-1 week', '+2 weeks');
 
             $departure_date = $departure_date_time->format('Y-m-d');
             $departure_time = $departure_date_time->format('H:i:s');
@@ -41,7 +41,7 @@ class TrainsTableSeeder extends Seeder
             $newTrain->departure_time=$departure_time;
             $newTrain->arrival_date=$arrival_date_time->format('Y-m-d');
             $newTrain->arrival_time=$arrival_date_time->format('H:i:s');
-            $newTrain->train_num=$faker->regexify('[A-Z]{2}[0-8]{4}');
+            $newTrain->train_num=$faker->regexify('[A-Z]{2}[0-9]{4}');
             $newTrain->coaches_count=$faker->randomDigitNotNull();
 
         $newTrain->save();
